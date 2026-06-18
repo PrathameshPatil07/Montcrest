@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Montcrest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+787434c4d7b33eb8c32816ab6b7117dc2299236b")]
 [assembly: System.Reflection.AssemblyProductAttribute("Montcrest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Montcrest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,15 @@
+D:\.NetProjects\Demo\Fin Track\Montcrest\Montcrest.BLL\bin\Debug\net8.0\Montcrest.BLL.deps.json
+D:\.NetProjects\Demo\Fin Track\Montcrest\Montcrest.BLL\bin\Debug\net8.0\Montcrest.BLL.dll
+D:\.NetProjects\Demo\Fin Track\Montcrest\Montcrest.BLL\bin\Debug\net8.0\Montcrest.BLL.pdb
+D:\.NetProjects\Demo\Fin Track\Montcrest\Montcrest.BLL\bin\Debug\net8.0\Montcrest.DAL.dll
+D:\.NetProjects\Demo\Fin Track\Montcrest\Montcrest.BLL\bin\Debug\net8.0\Montcrest.DAL.pdb
+D:\.NetProjects\Demo\Fin Track\Montcrest\Montcrest.BLL\obj\Debug\net8.0\Montcrest.BLL.csproj.AssemblyReference.cache
+D:\.NetProjects\Demo\Fin Track\Montcrest\Montcrest.BLL\obj\Debug\net8.0\Montcrest.BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\.NetProjects\Demo\Fin Track\Montcrest\Montcrest.BLL\obj\Debug\net8.0\Montcrest.BLL.AssemblyInfoInputs.cache
+D:\.NetProjects\Demo\Fin Track\Montcrest\Montcrest.BLL\obj\Debug\net8.0\Montcrest.BLL.AssemblyInfo.cs
+D:\.NetProjects\Demo\Fin Track\Montcrest\Montcrest.BLL\obj\Debug\net8.0\Montcrest.BLL.csproj.CoreCompileInputs.cache
+D:\.NetProjects\Demo\Fin Track\Montcrest\Montcrest.BLL\obj\Debug\net8.0\Montcres.AE12A517.Up2Date
+D:\.NetProjects\Demo\Fin Track\Montcrest\Montcrest.BLL\obj\Debug\net8.0\Montcrest.BLL.dll
+D:\.NetProjects\Demo\Fin Track\Montcrest\Montcrest.BLL\obj\Debug\net8.0\refint\Montcrest.BLL.dll
+D:\.NetProjects\Demo\Fin Track\Montcrest\Montcrest.BLL\obj\Debug\net8.0\Montcrest.BLL.pdb
+D:\.NetProjects\Demo\Fin Track\Montcrest\Montcrest.BLL\obj\Debug\net8.0\ref\Montcrest.BLL.dll

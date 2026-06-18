@@ -1,0 +1,341 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|d:\\.netprojects\\demo\\fin track\\montcrest\\montcrest.dal\\repository\\implementation\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|solutionrelative:montcrest.dal\\repository\\implementation\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|d:\\.netprojects\\demo\\fin track\\montcrest\\montcrest.dal\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|solutionrelative:montcrest.dal\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|d:\\.netprojects\\demo\\fin track\\montcrest\\montcrest.dal\\repository\\implementation\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|solutionrelative:montcrest.dal\\repository\\implementation\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|d:\\.netprojects\\demo\\fin track\\montcrest\\montcrest.dal\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|solutionrelative:montcrest.dal\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C259C91B-D5E2-425B-9E7D-5E30520B684D}|Montcrest\\Montcrest.csproj|d:\\.netprojects\\demo\\fin track\\montcrest\\montcrest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C259C91B-D5E2-425B-9E7D-5E30520B684D}|Montcrest\\Montcrest.csproj|solutionrelative:montcrest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|d:\\.netprojects\\demo\\fin track\\montcrest\\montcrest.dal\\repository\\interface\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|solutionrelative:montcrest.dal\\repository\\interface\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|d:\\.netprojects\\demo\\fin track\\montcrest\\montcrest.dal\\repository\\interface\\iloginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|solutionrelative:montcrest.dal\\repository\\interface\\iloginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|d:\\.netprojects\\demo\\fin track\\montcrest\\montcrest.dal\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|solutionrelative:montcrest.dal\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|d:\\.netprojects\\demo\\fin track\\montcrest\\montcrest.dal\\migrations\\20260616064149_initialcommit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|solutionrelative:montcrest.dal\\migrations\\20260616064149_initialcommit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|d:\\.netprojects\\demo\\fin track\\montcrest\\montcrest.dal\\model\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|solutionrelative:montcrest.dal\\model\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|d:\\.netprojects\\demo\\fin track\\montcrest\\montcrest.dal\\montcrest.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2DA91B1F-08A3-405D-9B6B-E99DAFF70892}|Montcrest.DAL\\Montcrest.DAL.csproj|solutionrelative:montcrest.dal\\montcrest.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C259C91B-D5E2-425B-9E7D-5E30520B684D}|Montcrest\\Montcrest.csproj|d:\\.netprojects\\demo\\fin track\\montcrest\\montcrest\\montcrest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C259C91B-D5E2-425B-9E7D-5E30520B684D}|Montcrest\\Montcrest.csproj|solutionrelative:montcrest\\montcrest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C259C91B-D5E2-425B-9E7D-5E30520B684D}|Montcrest\\Montcrest.csproj|d:\\.netprojects\\demo\\fin track\\montcrest\\montcrest\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C259C91B-D5E2-425B-9E7D-5E30520B684D}|Montcrest\\Montcrest.csproj|solutionrelative:montcrest\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C259C91B-D5E2-425B-9E7D-5E30520B684D}|Montcrest\\Montcrest.csproj|d:\\.netprojects\\demo\\fin track\\montcrest\\montcrest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C259C91B-D5E2-425B-9E7D-5E30520B684D}|Montcrest\\Montcrest.csproj|solutionrelative:montcrest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B4C2948-0C9A-4B42-8682-6D28E6DB6644}|Montcrest.BLL\\Montcrest.BLL.csproj|d:\\.netprojects\\demo\\fin track\\montcrest\\montcrest.bll\\services\\implementation\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B4C2948-0C9A-4B42-8682-6D28E6DB6644}|Montcrest.BLL\\Montcrest.BLL.csproj|solutionrelative:montcrest.bll\\services\\implementation\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C259C91B-D5E2-425B-9E7D-5E30520B684D}|Montcrest\\Montcrest.csproj|d:\\.netprojects\\demo\\fin track\\montcrest\\montcrest\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C259C91B-D5E2-425B-9E7D-5E30520B684D}|Montcrest\\Montcrest.csproj|solutionrelative:montcrest\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B4C2948-0C9A-4B42-8682-6D28E6DB6644}|Montcrest.BLL\\Montcrest.BLL.csproj|d:\\.netprojects\\demo\\fin track\\montcrest\\montcrest.bll\\services\\interface\\iloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B4C2948-0C9A-4B42-8682-6D28E6DB6644}|Montcrest.BLL\\Montcrest.BLL.csproj|solutionrelative:montcrest.bll\\services\\interface\\iloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B4C2948-0C9A-4B42-8682-6D28E6DB6644}|Montcrest.BLL\\Montcrest.BLL.csproj|d:\\.netprojects\\demo\\fin track\\montcrest\\montcrest.bll\\services\\implementation\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B4C2948-0C9A-4B42-8682-6D28E6DB6644}|Montcrest.BLL\\Montcrest.BLL.csproj|solutionrelative:montcrest.bll\\services\\implementation\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B4C2948-0C9A-4B42-8682-6D28E6DB6644}|Montcrest.BLL\\Montcrest.BLL.csproj|d:\\.netprojects\\demo\\fin track\\montcrest\\montcrest.bll\\services\\interface\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B4C2948-0C9A-4B42-8682-6D28E6DB6644}|Montcrest.BLL\\Montcrest.BLL.csproj|solutionrelative:montcrest.bll\\services\\interface\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Montcrest.DAL\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Montcrest.DAL\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T06:11:25.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginRepository.cs",
+              "DocumentMoniker": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Repository\\Implementation\\LoginRepository.cs",
+              "RelativeDocumentMoniker": "Montcrest.DAL\\Repository\\Implementation\\LoginRepository.cs",
+              "ToolTip": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Repository\\Implementation\\LoginRepository.cs",
+              "RelativeToolTip": "Montcrest.DAL\\Repository\\Implementation\\LoginRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T06:59:46.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ILoginRepository.cs",
+              "DocumentMoniker": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Repository\\Interface\\ILoginRepository.cs",
+              "RelativeDocumentMoniker": "Montcrest.DAL\\Repository\\Interface\\ILoginRepository.cs",
+              "ToolTip": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Repository\\Interface\\ILoginRepository.cs",
+              "RelativeToolTip": "Montcrest.DAL\\Repository\\Interface\\ILoginRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T06:44:51.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Repository\\Interface\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Montcrest.DAL\\Repository\\Interface\\IUserRepository.cs",
+              "ToolTip": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Repository\\Interface\\IUserRepository.cs",
+              "RelativeToolTip": "Montcrest.DAL\\Repository\\Interface\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T06:43:59.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Model\\User.cs",
+              "RelativeDocumentMoniker": "Montcrest.DAL\\Model\\User.cs",
+              "ToolTip": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Model\\User.cs",
+              "RelativeToolTip": "Montcrest.DAL\\Model\\User.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAkwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T06:14:02.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Repository\\Implementation\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Montcrest.DAL\\Repository\\Implementation\\UserRepository.cs",
+              "ToolTip": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Repository\\Implementation\\UserRepository.cs",
+              "RelativeToolTip": "Montcrest.DAL\\Repository\\Implementation\\UserRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T06:53:12.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest\\appsettings.json",
+              "RelativeDocumentMoniker": "Montcrest\\appsettings.json",
+              "ToolTip": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest\\appsettings.json",
+              "RelativeToolTip": "Montcrest\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-16T06:26:36.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Montcrest.DAL\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Montcrest.DAL\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T07:57:50.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260616064149_InitialCommit.cs",
+              "DocumentMoniker": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Migrations\\20260616064149_InitialCommit.cs",
+              "RelativeDocumentMoniker": "Montcrest.DAL\\Migrations\\20260616064149_InitialCommit.cs",
+              "ToolTip": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Migrations\\20260616064149_InitialCommit.cs",
+              "RelativeToolTip": "Montcrest.DAL\\Migrations\\20260616064149_InitialCommit.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAcwCYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T06:41:50.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.cs",
+              "DocumentMoniker": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Model\\Login.cs",
+              "RelativeDocumentMoniker": "Montcrest.DAL\\Model\\Login.cs",
+              "ToolTip": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Model\\Login.cs",
+              "RelativeToolTip": "Montcrest.DAL\\Model\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T06:17:42.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Montcrest.DAL.csproj",
+              "DocumentMoniker": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Montcrest.DAL.csproj",
+              "RelativeDocumentMoniker": "Montcrest.DAL\\Montcrest.DAL.csproj",
+              "ToolTip": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.DAL\\Montcrest.DAL.csproj",
+              "RelativeToolTip": "Montcrest.DAL\\Montcrest.DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-16T06:10:11.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Montcrest.csproj",
+              "DocumentMoniker": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest\\Montcrest.csproj",
+              "RelativeDocumentMoniker": "Montcrest\\Montcrest.csproj",
+              "ToolTip": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest\\Montcrest.csproj",
+              "RelativeToolTip": "Montcrest\\Montcrest.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-16T06:23:36.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "Montcrest\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "Montcrest\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAASwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T07:33:50.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest\\Program.cs",
+              "RelativeDocumentMoniker": "Montcrest\\Program.cs",
+              "ToolTip": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest\\Program.cs",
+              "RelativeToolTip": "Montcrest\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T06:27:30.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.BLL\\Services\\Interface\\IUserService.cs",
+              "RelativeDocumentMoniker": "Montcrest.BLL\\Services\\Interface\\IUserService.cs",
+              "ToolTip": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.BLL\\Services\\Interface\\IUserService.cs",
+              "RelativeToolTip": "Montcrest.BLL\\Services\\Interface\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T07:12:24.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.BLL\\Services\\Implementation\\UserService.cs",
+              "RelativeDocumentMoniker": "Montcrest.BLL\\Services\\Implementation\\UserService.cs",
+              "ToolTip": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.BLL\\Services\\Implementation\\UserService.cs",
+              "RelativeToolTip": "Montcrest.BLL\\Services\\Implementation\\UserService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T07:15:03.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ILoginService.cs",
+              "DocumentMoniker": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.BLL\\Services\\Interface\\ILoginService.cs",
+              "RelativeDocumentMoniker": "Montcrest.BLL\\Services\\Interface\\ILoginService.cs",
+              "ToolTip": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.BLL\\Services\\Interface\\ILoginService.cs",
+              "RelativeToolTip": "Montcrest.BLL\\Services\\Interface\\ILoginService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T07:28:02.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginService.cs",
+              "DocumentMoniker": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.BLL\\Services\\Implementation\\LoginService.cs",
+              "RelativeDocumentMoniker": "Montcrest.BLL\\Services\\Implementation\\LoginService.cs",
+              "ToolTip": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest.BLL\\Services\\Implementation\\LoginService.cs",
+              "RelativeToolTip": "Montcrest.BLL\\Services\\Implementation\\LoginService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T07:28:55.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Montcrest\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\.NetProjects\\Demo\\Fin Track\\Montcrest\\Montcrest\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Montcrest\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA8wC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T07:31:35.032Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
